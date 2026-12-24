@@ -1,1 +1,0 @@
-& "$env:USERPROFILE\.pico-sdk\cmake\v4.3.4\bin\cmake.exe" --build "C:\Users\Nitro\OneDrive\Desktop\badusb\pico_usb_hid_demo\build" --parallel 4
