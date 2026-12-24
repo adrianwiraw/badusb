@@ -25,7 +25,7 @@ set(CMAKE_CXX_STANDARD 17)
 pico_sdk_init()
 
 add_executable(pico_usb_hid_demo
-    main.c
+    pico_usb_hid_demo.c
     usb_descriptors.c
 )
 

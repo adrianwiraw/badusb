@@ -48,8 +48,8 @@ uint8_t const *tud_descriptor_configuration_cb(uint8_t index)
 
 static char const *string_desc_arr[] = {
     (const char[]){0x09, 0x04},
-    "Venice",
-    "BadUSB Keyboard",
+    "Pico Demo",
+    "Pico HID Text Demo",
     "0001"};
 
 static uint16_t _desc_str[32];
